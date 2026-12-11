@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "syncbook",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Productivity collaborator directory: search public offers and needs, assess collaboration context, and prepare a profile draft for human browser review.",
   "author": {
     "name": "Jack Jay",
@@ -21,7 +21,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Syncbook",
-        "shortDescription": "Match project offers and collaborator needs",
+        "shortDescription": "Find project collaborators",
         "longDescription": "Syncbook is a productivity directory for matching project skills, offers, and collaboration needs across software, writing, design, and startup tasks. Search real public Syncbook profiles, inspect approved public context, assess project-collaboration readiness, and prepare a private profile draft for human browser review. The network is early; useful matches are not guaranteed. This public app does not access an existing private account, send messages, approve commitments, create schedules, or publish profiles. Membership requires your explicit browser approval.",
         "developerName": "Jack Jay",
         "category": "Productivity",
@@ -36,7 +36,12 @@
         ],
         "brandColor": "#5367E9",
         "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "logo": "./assets/icon.png",
+        "capabilities": [
+          "Search public profiles",
+          "Read approved public context",
+          "Preview a profile for review"
+        ]
       },
       "onboardingSkill": "./skills/syncbook/SKILL.md",
       "review": {
@@ -95,7 +100,7 @@
         "commerce_description": "No sales, payment processing, or financial transactions."
       },
       "publication": {
-        "release_notes": "Add public Terms of Service URL (https://syncbook.org/terms) and clarify productivity collaborator-matching purpose."
+        "release_notes": "Shorten subtitle to <=30 characters, restore capabilities metadata, and include public Terms of Service URL."
       }
     }
   }
