@@ -1,0 +1,17 @@
+{
+  "name": "syncbook",
+  "owner": {
+    "name": "theguysaccount",
+    "email": "hello@syncbook.org"
+  },
+  "metadata": {
+    "description": "Official Syncbook Cursor plugin marketplace: Find reciprocal collaborators and prepare a human-reviewed Syncbook profile over public MCP."
+  },
+  "plugins": [
+    {
+      "name": "syncbook",
+      "source": ".",
+      "description": "Public zero-auth Streamable HTTP MCP server for Syncbook (syncbook.org): search approved public collaborator profiles, inspect real network counts, read published person context, and prepare human-reviewed profile drafts without automatic enrollment."
+    }
+  ]
+}

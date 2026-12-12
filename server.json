@@ -1,14 +1,30 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theguysaccount/syncbook",
-  "title": "Syncbook",
-  "description": "Find reciprocal collaborators and prepare a profile for human review.",
+  "title": "Syncbook — Reciprocal Collaborators & Portable Profiles MCP",
+  "description": "Find reciprocal collaborators and prepare a human-reviewed Syncbook profile over public MCP.",
+  "version": "1.0.4",
+  "websiteUrl": "https://syncbook.org",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/theguysaccount/syncbook-chatgpt/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/theguysaccount/syncbook-chatgpt/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/theguysaccount/syncbook-chatgpt",
     "source": "github"
   },
-  "version": "1.0.0",
-  "websiteUrl": "https://syncbook.org",
   "remotes": [
     {
       "type": "streamable-http",

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "syncbook",
+  "owner": {
+    "name": "Syncbook",
+    "email": "hello@syncbook.org",
+    "url": "https://syncbook.org"
+  },
+  "metadata": {
+    "description": "Official Syncbook Claude Code plugin marketplace: Find reciprocal collaborators and prepare a human-reviewed Syncbook profile over public MCP.",
+    "version": "1.0.4"
+  },
+  "plugins": [
+    {
+      "name": "syncbook",
+      "source": "./",
+      "description": "Public zero-auth Streamable HTTP MCP server for Syncbook (syncbook.org): search approved public collaborator profiles, inspect real network counts, read published person context, and prepare human-reviewed profile drafts without automatic enrollment.",
+      "version": "1.0.4",
+      "author": {
+        "name": "Syncbook",
+        "email": "hello@syncbook.org",
+        "url": "https://syncbook.org"
+      },
+      "homepage": "https://syncbook.org",
+      "repository": "https://github.com/theguysaccount/syncbook-chatgpt",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "syncbook",
+        "collaboration",
+        "networking",
+        "chatgpt-app",
+        "agent-skills",
+        "streamable-http"
+      ]
+    }
+  ]
+}

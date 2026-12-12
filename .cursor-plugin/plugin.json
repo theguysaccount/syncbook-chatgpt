@@ -1,0 +1,35 @@
+{
+  "name": "syncbook",
+  "displayName": "Syncbook",
+  "version": "1.0.4",
+  "description": "Public zero-auth Streamable HTTP MCP server for Syncbook (syncbook.org): search approved public collaborator profiles, inspect real network counts, read published person context, and prepare human-reviewed profile drafts without automatic enrollment.",
+  "author": {
+    "name": "Syncbook",
+    "email": "hello@syncbook.org"
+  },
+  "publisher": "theguysaccount",
+  "homepage": "https://syncbook.org",
+  "repository": "https://github.com/theguysaccount/syncbook-chatgpt",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "productivity",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "syncbook",
+    "collaboration",
+    "networking",
+    "chatgpt-app",
+    "agent-skills",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "syncbook",
+    "collaboration",
+    "networking"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

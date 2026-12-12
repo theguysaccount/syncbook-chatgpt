@@ -1,0 +1,46 @@
+{
+  "name": "syncbook",
+  "version": "1.0.4",
+  "description": "Public zero-auth Streamable HTTP MCP server for Syncbook (syncbook.org): search approved public collaborator profiles, inspect real network counts, read published person context, and prepare human-reviewed profile drafts without automatic enrollment.",
+  "author": {
+    "name": "Syncbook",
+    "url": "https://syncbook.org"
+  },
+  "homepage": "https://syncbook.org",
+  "repository": "https://github.com/theguysaccount/syncbook-chatgpt",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "syncbook",
+    "collaboration",
+    "networking",
+    "chatgpt-app",
+    "agent-skills",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Syncbook",
+    "shortDescription": "Find reciprocal collaborators & prepare reviewed profiles",
+    "longDescription": "Public zero-auth Streamable HTTP MCP server for Syncbook (syncbook.org): search approved public collaborator profiles, inspect real network counts, read published person context, and prepare human-reviewed profile drafts without automatic enrollment.",
+    "developerName": "Syncbook",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://syncbook.org",
+    "supportURL": "https://syncbook.org/agents",
+    "privacyPolicyURL": "https://syncbook.org/privacy",
+    "defaultPrompt": [
+      "Check real approved Syncbook network counts and search public collaborators offering design help.",
+      "Read a public Syncbook member's approved card and published context.",
+      "Assess and preview a truthful Syncbook profile draft from my explicit details before human review."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#0D9488"
+  }
+}

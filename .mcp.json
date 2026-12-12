@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncbook-public": {
+      "type": "http",
+      "url": "https://syncbook.org/mcp/public"
+    }
+  }
+}
